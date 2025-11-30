@@ -1,0 +1,9 @@
+{
+  "contractAddress": "0xfa734c931b9929a1c1df8fbb91bfb934dc270c3a",
+  "transactionHash": "0x18a6b66f5b2a9bdc4f4598016c055fe1ae7003fb9ec19701ee7701e145ff76f4",
+  "blockNumber": "9739197",
+  "deployer": "0x1c2cCF71ad3057991C967a19cb933B641860d2c3",
+  "timestamp": "2025-11-30T14:38:29.039Z",
+  "network": "sepolia",
+  "type": "fhevm-0.9"
+}
